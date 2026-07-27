@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fe;
+}
+
+/* Navbar */
+
+.custom-navbar {
+    background: linear-gradient(
+        90deg,
+        #0f172a,
+        #1e3a8a
+    );
+
+    padding: 15px 0;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: white !important;
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 17px;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #93c5fd !important;
+    transform: translateY(-2px);
+}
+
+/* Dashboard Cards */
+
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-body h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.card-body h5 {
+    font-size: 18px;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* Tables */
+
+.table {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: #0f172a;
+    color: white;
+}
+
+.table tbody tr:hover {
+    background: #eef2ff;
+}
+
+/* Welcome Card */
+
+.card-body p {
+    margin-bottom: 5px;
+}
+
+/* Footer */
+
+footer,
+h6 {
+    color: #64748b;
+}
+
+/* Dark Mode */
+
+.dark-mode {
+    background: #111827;
+    color: white;
+}
+
+.dark-mode .card {
+    background: #1f2937;
+    color: white;
+}
+
+.dark-mode .table {
+    color: white;
+}
+
+.dark-mode .table tbody tr:hover {
+    background: #374151;
+}
+
+.dark-mode .custom-navbar {
+    background: linear-gradient(
+        90deg,
+        #000000,
+        #1f2937
+    );
+}
+
+/* Scroll Bar */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2563eb;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #dbeafe;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .card-body h1 {
+        font-size: 32px;
+    }
+
+    .btn-lg {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

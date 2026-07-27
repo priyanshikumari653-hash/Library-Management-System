@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-4">
+
+    <h2>Login</h2>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <input type="text" name="username" class="form-control mb-3" placeholder="Username">
+
+        <input type="password" name="password" class="form-control mb-3" placeholder="Password">
+
+        <button class="btn btn-primary">Login</button>
+        <div class="text-center mt-3">
+
+    <a href="{% url 'forgot_password' %}">
+        Forgot Password?
+    </a>
+
+</div>
+
+    </form>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

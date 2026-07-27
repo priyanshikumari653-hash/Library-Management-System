@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Feedback
+{% endblock %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-primary text-white">
+
+            <h3>💬 Feedback</h3>
+
+        </div>
+
+        <div class="card-body">
+
+            <form method="POST">
+
+                {% csrf_token %}
+
+                <textarea
+                    name="message"
+                    class="form-control mb-3"
+                    rows="5"
+                    placeholder="Write your feedback..."
+                    required>
+                </textarea>
+
+                <button
+                    class="btn btn-success">
+
+                    Submit
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="mt-4">
+
+        {% for item in feedbacks %}
+
+        <div class="card mb-3">
+
+            <div class="card-body">
+
+                <h5>
+
+                    {{ item.user.username }}
+
+                </h5>
+
+                <p>
+
+                    {{ item.message }}
+
+                </p>
+
+                <small class="text-muted">
+
+                    {{ item.created_at }}
+
+                </small>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}

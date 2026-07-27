@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Student ID Card
+{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-5">
+
+            <div class="card shadow text-center">
+
+                <div class="card-header bg-primary text-white">
+
+                    <h3>📚 Library ID Card</h3>
+
+                </div>
+
+                <div class="card-body">
+
+                    {% if student.photo %}
+
+                        <img src="{{ student.photo.url }}"
+                             width="140"
+                             height="140"
+                             class="rounded-circle mb-3">
+
+                    {% endif %}
+
+                    <h4>{{ student.name }}</h4>
+
+                    <p><strong>ID:</strong> {{ student.id }}</p>
+
+                    <p><strong>Email:</strong> {{ student.email }}</p>
+
+                    <p><strong>Phone:</strong> {{ student.phone }}</p>
+
+                    <p><strong>Address:</strong> {{ student.address }}</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
